@@ -1,0 +1,7 @@
+pytest>=8.0
+requests>=2.32
+pytest-playwright>=0.5
+pytest-azurepipelines>=1.0
+pytest-performancetotal>=1.0
+pytest-ads-testplan>=0.1
+playwright>=1.44
